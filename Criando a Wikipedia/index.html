@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikipedia</title>
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+    <header>
+        <section id="começo">
+            <h1>Energia Sustentavel</h1>
+            <p>A energia limpa do mundo</p>
+        </section>
+    </header>
+
+    <nav> |
+        <a href="#começo">Titulo</a> |
+        <a href="#biografia-visual">Biografia visual</a> |
+        <a href="#curiosidades">Curiosidades</a> |
+        <a href="#tabela-dados">Tabela</a> |
+        <button id="toggle-dark-mode">Modo Escuro</button>
+    </nav>
+
+    <main>
+        <section id="titulo">
+            <h2>Definição</h2>
+            <p>A Comissão Brundtland das Nações Unidas descreveu o conceito de desenvolvimento sustentável, para o qual a energia é um componente fundamental, em seu relatório de 1987, Nosso Futuro Comum. Definiu o desenvolvimento sustentável como a satisfação das “necessidades do presente sem comprometer a capacidade das gerações futuras de satisfazerem as suas próprias necessidades”. Esta descrição do desenvolvimento sustentável tem sido referenciada em muitas definições e explicações de energia sustentável.</p>
+        </section>
+
+    <section id="biografia-visual">
+        <h2>Biografia Visual</h2>
+            <img src="foto energia sustentavel.jpg" alt="">
+            <p>Painel solar que exemplifica a energia sustentável usada no mundo.</p>
+    </section>
+
+        <section id="curiosidades">
+            <h2>Curiosidades</h2>
+            <ul>
+                <li>A energia solar que atinge a Terra em uma hora seria suficiente para abastecer o mundo inteiro por um ano — se fosse totalmente captada e armazenada!</li>
+                <li>A Islândia é o único país do mundo que produz praticamente 100% da sua eletricidade a partir de fontes renováveis, como geotérmica e hidrelétrica.</li>
+                <li>Turbinas eólicas modernas podem ter pás de mais de 100 metros de comprimento — quase o tamanho de um campo de futebol.</li>
+                <li>O Brasil é líder em energia renovável: cerca de 80% da eletricidade do país vem de fontes como hidrelétricas, eólicas, solares e biomassa.</li>
+                <li>A energia renovável gera mais empregos que os combustíveis fósseis. Estima-se que o setor de energias limpas já emprega mais de 13 milhões de pessoas no mundo.</li>
+            </ul>
+        </section>
+    </main>
+
+    <section id="tabela-dados">
+        <h2>Linha do Tempo da Energia Sustentável</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Ano</th>
+                    <th>Evento</th>
+                    <th>Impacto</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1970</td>
+                    <td>Primeira Usina de energia eólica</td>
+                    <td>Início do uso comercial da energia solar</td>
+                </tr>
+                <tr>
+                    <td>1990</td>
+                    <td>Popularização da energia eólica</td>
+                    <td>Aumento da Geração renovável mundial</td>
+                </tr>
+                <tr>
+                    <td>2000</td>
+                    <td>Acordos globais ambientais</td>
+                    <td>Redução de emissão de carbono</td>
+                </tr>
+                <tr>
+                    <td>2015</td>
+                    <td>Acordo de Paris</td>
+                    <td>Compromisso Global com sustentabilidade</td>
+                </tr>
+                <tr>
+                    <td>2020</td>
+                    <td>Crescimento da energia renovel</td>
+                    <td>Maior investimento e inovação</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="citacao">
+        <blockquote>
+            "A energia sustentável não é uma escolha, é uma necessidade para o futuro do nosso planeta".
+            <br>
+            <cite>- Jane Goodall</cite>
+        </blockquote>
+    </section>
+
+    <header>
+  <h1>Energia Sustentável</h1>
+  <p>A energia limpa do mundo</p>
+</header>
+</body>
+
+<script>
+  const toggleButton = document.getElementById("toggle-dark-mode");
+  const body = document.body;
+
+  toggleButton.addEventListener("click", () => {
+    body.classList.toggle("dark-mode");
+
+    // Altera o texto do botão
+    if (body.classList.contains("dark-mode")) {
+      toggleButton.textContent = "Modo Claro";
+    } else {
+      toggleButton.textContent = "Modo Escuro";
+    }
+  });
+</script>
+
+    <main>
+        <section id="referencias">
+            <h2>Referencias</h2>
+            <ol>
+                <li><a href="https://web.archive.org/web/20210127144447/https://www.open.edu/openlearn/nature-environment/environmental-studies/introduction-sustainable-energy/content-section-2"> «Definitions: energy, sustainability and the future». The Open University</a></li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Última atualização em:03/08/2025</p>
+    </footer>
+
+</html>
